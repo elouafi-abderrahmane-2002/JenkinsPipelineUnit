@@ -27,7 +27,7 @@ java {
 }
 
 dependencies {
-    implementation('org.codehaus.groovy:groovy-all:2.4.21')
+    implementation('org.codehaus.groovy:groovy-all:3.0.25')
     implementation('com.cloudbees:groovy-cps:4238.va_6fb_65c1f699')
     testImplementation('io.jenkins.plugins:pipeline-groovy-lib:787.ve2fef0efdca_6')
     implementation('commons-io:commons-io:2.21.0')
